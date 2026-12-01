@@ -1,0 +1,47 @@
+# StreamNexus — guia de instalação e primeiros passos
+
+A StreamNexus junta filmes, séries, TV, música e livros numa só app para Windows. Muita coisa funciona logo, sem contas nem configurações. As contas de outros serviços servem só para acrescentar mais conteúdo.
+
+## 1. Instalar
+
+1. Descarrega o `StreamNexus-Setup-….exe` da página de [Releases](https://github.com/NightmareFTW/StreamNexus-releases/releases/latest) e abre-o.
+2. Pode aparecer o aviso **"O Windows protegeu o seu PC"**, porque o instalador ainda não tem assinatura digital. Carrega em **Mais informações** e depois em **Executar mesmo assim**.
+3. Segue o instalador e abre a StreamNexus.
+
+## 2. Primeiro arranque
+
+- **Conta (opcional):** escolhe **Entrar** ou **Criar conta** se quiseres os perfis da casa (histórico, lista e preferências) em mais do que um computador. Se não quiseres conta, escolhe **Continuar como convidado**: os perfis ficam só neste computador. Podes criar conta mais tarde em **Definições → Conta**.
+- **Código de convite (opcional):** se alguém te deu um código que começa por `SN1.` e um PIN, cola-os no ecrã **"Vamos ligar a StreamNexus"**. As ligações dessa pessoa ficam configuradas de uma vez. Se não tens código, carrega em **Configurar mais tarde**.
+- **Perfis:** no ecrã **"Quem está a ver?"** cria o teu perfil, com nome e avatar. Cada pessoa tem o seu histórico, a sua lista e as suas preferências. Também há perfis para crianças.
+
+## 3. O que funciona logo, sem contas
+
+| Onde | O que tens |
+|---|---|
+| **Início** | Calendário de estreias, sugestões e o widget de música |
+| **Filmes e Séries** | Catálogo completo, trailers e onde ver em Portugal |
+| **TV** | Canais em direto por país e, nos canais portugueses, guia de programação com "A dar agora", lembretes e "Rever na RTP Play" |
+| **Música** | Pesquisa, álbuns, as tuas playlists e "Músicas de que gostas", com excertos de 30 segundos e faixas completas gratuitas quando existem |
+| **Livros** | Descoberta de livros, a tua estante de leitura e livros gratuitos e legais (Internet Archive, Open Library, Project Gutenberg, Standard Ebooks, Wikisource, HathiTrust, LibriVox). O botão **Ler agora** abre o livro na app, com **ler em voz alta** |
+| **Legendas** | Legendas em português de Portugal primeiro, sem conta |
+
+## 4. Para ter mais (opcional)
+
+Junta só o que te interessa, em **Definições**:
+
+- **Real-Debrid** (pago e pessoal): para ver filmes e séries a partir de torrents. Não partilhes a tua conta. Liga-a no cartão Real-Debrid do **Início**.
+- **Addons** (página **Addons**): cola o endereço `manifest.json` de um addon compatível com o Stremio. As ligações aparecem na ficha de cada título.
+- **Catálogos de livros (OPDS)** (página **Addons**): liga o teu servidor de livros (Calibre-Web, Kavita, Komga…). Os livros dele aparecem nas fontes de cada livro.
+- **Spotify Premium:** para ouvires as músicas completas dentro da app e importares as tuas playlists. Liga a conta na aba **Música**.
+- **OpenSubtitles:** a conta só dá acesso a mais algumas legendas.
+
+## 5. Atualizações
+
+A app procura versões novas quando arranca. Em **Definições → Atualizações** carrega em **Atualizar agora**: a app descarrega a versão nova, confirma que o ficheiro é o original e reabre já atualizada.
+
+## Se algo falhar
+
+- **Nada carrega ou aparece "fetch failed":** confirma que tens internet. Se usas fontes noutro computador (por exemplo através do Tailscale), confirma que essa ligação está ativa.
+- **O convite diz "PIN errado":** confirma o PIN e copia o código **inteiro**, sem espaços a mais.
+- **Um canal de TV não abre:** as emissões públicas às vezes param. A app esconde sozinha os canais que estão em baixo; experimenta outro canal.
+- **"Rever na RTP Play" mostra um aviso de cookies:** aceita uma vez e a escolha fica guardada.

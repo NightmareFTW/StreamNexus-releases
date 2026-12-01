@@ -10,7 +10,7 @@ Get `StreamNexus-Setup-<version>.exe` from the **[latest release](https://github
 
 The installer is not code-signed yet, so Windows SmartScreen may show a warning: click **More info → Run anyway**.
 
-Setting it up for the family? Follow the **[quick guide (Portuguese)](docs/family-guide-pt.md)**: install, paste the invite code and PIN, and connect your own Real-Debrid account.
+New to StreamNexus? Follow the **[installation and first steps guide (Portuguese)](docs/user-guide-pt.md)**. Much of the app works right away, with no accounts. The old family guide is [archived](docs/archive/family-guide-pt.md).
 
 ## Updates
 
@@ -22,7 +22,7 @@ The app checks this repository for new versions when it starts. Go to **Settings
 
 ### Home
 ![Home](screenshots/01-home.png)
-Personal greeting, continue watching, release calendar and shelves that keep loading as you scroll.
+Personal greeting, release calendar grouped by day, suggestions and a music widget that follows what plays in the Music tab.
 
 ### Movies
 ![Movies](screenshots/02-films.png)
@@ -32,29 +32,41 @@ Full TMDB movie catalog with featured banners, genres and infinite scroll.
 ![Series](screenshots/03-series.png)
 Series with season and episode navigation, resume and next-episode countdown.
 
-### Live TV
+### Live TV and TV guide
 ![Live TV](screenshots/04-tv.png)
-Live channels by country from public IPTV lists; offline channels are hidden automatically.
+Live channels by country. Portuguese channels get a programme guide: what is on now, a grid from yesterday to next week, reminders, and past RTP shows in RTP Play.
 
 ### Music
 ![Music](screenshots/05-music.png)
-Discovery via iTunes and optionally Spotify, with previews, free full-length tracks (Internet Archive, Audius) and one-click album opening in Spotify.
+A Spotify-style music tab with search, albums, your playlists and liked songs, Spotify playlist import, previews, and full playback with Spotify Premium.
 
 ### Books
 ![Books](screenshots/06-books.png)
-Open Library discovery, a reading shelf with stats, history, goals and achievements, and free legal sources (Project Gutenberg, Internet Archive, LibriVox).
+Open Library discovery and a reading shelf with stats, history, goals and achievements.
+
+### Free book sources
+![Book sources](screenshots/11-book-sources.png)
+Free, legal sources for each book (Internet Archive, Open Library, Project Gutenberg, Standard Ebooks, Wikisource, HathiTrust, LibriVox, and your own OPDS catalogs), with one-click "Read now".
+
+### Book reader
+![Book reader](screenshots/12-book-reader.png)
+In-app EPUB and PDF reader: two pages side by side, themes, font size, contents, and read aloud.
 
 ### Addons
 ![Addons](screenshots/07-addons.png)
-Any Stremio-compatible addon (Torrentio, TvVoo and others), with catalogs assigned per page.
+Any Stremio-compatible addon (Torrentio, TvVoo and others), with catalogs per page and a share button, plus OPDS book catalogs.
 
 ### Search
 ![Search](screenshots/08-search.png)
-Prowlarr release search by category, sent straight to Real-Debrid.
+One search across movies and series.
 
-### Details and streams
+### Details
 ![Details](screenshots/09-detail-modal.png)
-Cast, trailer, ratings, where to watch in Portugal, your list, and stream links from all your addons.
+Ratings, trailer, where to watch in Portugal, your list, and stream links from your addons.
+
+### Settings
+![Settings](screenshots/10-settings.png)
+Updates, title language, invites, streaming services, connections, account and credits.
 
 ---
 
@@ -66,19 +78,21 @@ Cast, trailer, ratings, where to watch in Portugal, your list, and stream links 
 - **Subtitles** from several sources, Portugal Portuguese first, with delay adjustment and "first line is now" alignment.
 - **Stremio addons**: paste a `manifest.json` URL; stream links show up in the details panel.
 - **Prowlarr + Real-Debrid**: search your indexers and play files that are ready in your Real-Debrid account.
-- **Live TV** by country, **music** (iTunes, Spotify, free full tracks), **books and audiobooks**.
-- **Family invite**: share the setup with an encrypted invite code plus a PIN sent separately.
+- **Live TV** by country, with a **TV guide** for Portuguese channels: on now, a week-long grid, reminders and RTP Play catch-up.
+- **Music** like Spotify: search, albums, your own playlists and liked songs, Spotify playlist import, previews and full playback with Premium.
+- **Books and audiobooks**: free legal sources, your own OPDS catalogs (Calibre-Web, Kavita, Komga…), and an **in-app EPUB/PDF reader** with read aloud.
+- **Optional account** to keep your household's profiles on any PC, and an **invite code** to share your setup (encrypted, with a PIN sent separately).
 - **In-app updates**, verified with SHA-256.
 - **Adult tab, off by default.** Only enable it if you are of legal age in your country.
 
 ## What you need
 
-Only the services you plan to use, added in **Settings**:
+Nothing to start: TV, music previews, free books and subtitles work without accounts. Add only the services you plan to use, in **Settings**:
 
 | Service | What it is for |
 |---|---|
 | **Real-Debrid** (paid, personal) | Play movies and series from torrents |
-| **TMDB** | Catalog data and artwork (usually included in the family invite) |
+| **TMDB** | Catalog data and artwork (can come with an invite) |
 | **Prowlarr** | Search your indexers |
 | **OpenSubtitles** (optional) | More subtitle results |
 | **Spotify Premium** (optional) | Full music playback inside the app |
@@ -89,4 +103,4 @@ API keys and passwords are stored encrypted on your computer.
 
 StreamNexus does not host or distribute media. It shows metadata from public APIs, embeds third-party players and connects to the services you configure. You are responsible for what you access and for following the law and each service's terms.
 
-StreamNexus is an independent project, not affiliated with TMDB, Real-Debrid, Prowlarr, OpenSubtitles, Spotify, Apple, the Internet Archive, Open Library, Project Gutenberg, LibriVox, Audius, iptv-org, castlabs or any site mentioned above.
+StreamNexus is an independent project, not affiliated with TMDB, Real-Debrid, Prowlarr, OpenSubtitles, Spotify, Apple, the Internet Archive, Open Library, Project Gutenberg, Standard Ebooks, Wikisource, HathiTrust, LibriVox, Audius, iptv-org, M3UPT, RTP, castlabs or any site mentioned above.

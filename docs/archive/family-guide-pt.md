@@ -1,4 +1,6 @@
-# StreamNexus — guia rápido para a família
+# StreamNexus — guia rápido para a família (arquivado)
+
+> **Arquivado em dezembro de 2026.** Este guia era para a primeira instalação na família (v1.0). O guia atual, para qualquer pessoa, está em [docs/user-guide-pt.md](../user-guide-pt.md).
 
 Isto leva uns 10 minutos e só se faz uma vez.
 
