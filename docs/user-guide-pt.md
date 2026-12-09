@@ -23,17 +23,20 @@ A StreamNexus junta filmes, séries, TV, música e livros numa só app para Wind
 | **TV** | Canais em direto por país e, nos canais portugueses, guia de programação com "A dar agora", lembretes e "Rever na RTP Play" |
 | **Música** | Pesquisa, álbuns, as tuas playlists e "Músicas de que gostas", com excertos de 30 segundos e faixas completas gratuitas quando existem |
 | **Livros** | Descoberta de livros, a tua estante de leitura e livros gratuitos e legais (Internet Archive, Open Library, Project Gutenberg, Standard Ebooks, Wikisource, HathiTrust, LibriVox). O botão **Ler agora** abre o livro na app, com **ler em voz alta** |
-| **Legendas** | Legendas em português de Portugal primeiro, sem conta |
+| **Legendas** | Legendas em português de Portugal primeiro, sem conta. A app ouve o áudio e acerta sozinha as legendas desfasadas; se precisares, o painel tem **Ajustar a sincronização à mão** |
+| **Workshop** (página **Addons**) | O aspeto da app, por perfil: onde fica o menu, como se mostram os catálogos, cores claras, escuras ou de alto contraste, e estilos prontos. Passa o rato por uma opção para a veres antes de escolher |
 
 ## 4. Para ter mais (opcional)
 
 Junta só o que te interessa, em **Definições**:
 
 - **Real-Debrid** (pago e pessoal): para ver filmes e séries a partir de torrents. Não partilhes a tua conta. Liga-a no cartão Real-Debrid do **Início**.
-- **Addons** (página **Addons**): cola o endereço `manifest.json` de um addon compatível com o Stremio. As ligações aparecem na ficha de cada título.
+- **Addons** (página **Addons**): cola o endereço `manifest.json` de um addon compatível com o Stremio. As ligações aparecem na ficha de cada título (nas séries, episódio a episódio). Se o Real-Debrid falhar, a app tenta sozinha um link direto de um addon. Em **Streams dos addons** podes tirar o visto **Real-Debrid** para ver torrents sem ele: nesse caso a app descarrega o vídeo de outras pessoas e partilha-o enquanto vês, e o teu endereço IP fica visível para elas.
 - **Catálogos de livros (OPDS)** (página **Addons**): liga o teu servidor de livros (Calibre-Web, Kavita, Komga…). Os livros dele aparecem nas fontes de cada livro.
 - **Spotify Premium:** para ouvires as músicas completas dentro da app e importares as tuas playlists. Liga a conta na aba **Música**.
 - **OpenSubtitles:** a conta só dá acesso a mais algumas legendas.
+- **SubDL** e **LegendasDivx.pt:** mais legendas em português. O SubDL pede uma chave gratuita (subdl.com); o LegendasDivx pede o token do teu perfil de membro. Cola-os em **Definições → Integrações**.
+- **Tradução automática (Gemini):** com uma chave gratuita do Google AI Studio, o painel das legendas traduz para português de Portugal uma legenda em PT-BR ou inglês. Um filme demora 1 a 3 minutos e fica guardado para a próxima vez.
 
 ## 5. Atualizações
 

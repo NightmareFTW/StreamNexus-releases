@@ -56,6 +56,12 @@ In-app EPUB and PDF reader: two pages side by side, themes, font size, contents,
 ![Addons](screenshots/07-addons.png)
 Any Stremio-compatible addon (Torrentio, TvVoo and others), with catalogs per page and a share button, plus OPDS book catalogs.
 
+### Workshop
+![Workshop](screenshots/13-workshop.png)
+Each profile picks its own look: menu position, catalog style, how a title opens, colour schemes (dark, light, high contrast) and ready-made styles inspired by how popular services are organised. Hover an option to preview it.
+
+![Workshop, light scheme](screenshots/14-workshop-light.png)
+
 ### Search
 ![Search](screenshots/08-search.png)
 One search across movies and series.
@@ -75,8 +81,10 @@ Updates, title language, invites, streaming services, connections, account and c
 - **Movies and series** from TMDB, with genres, infinite scroll, a release calendar and notifications when a new episode comes out.
 - **Profiles** with avatars and a kids profile; each person has their own history, list and preferences.
 - **Built-in player**: plays the file directly when it can, converts it with FFmpeg when it can't, resumes where you stopped, audio track and quality choice (original / 1080p / 720p), next episode with countdown, and **Open in VLC**.
-- **Subtitles** from several sources, Portugal Portuguese first, with delay adjustment and "first line is now" alignment.
-- **Stremio addons**: paste a `manifest.json` URL; stream links show up in the details panel.
+- **Workshop**: give each profile its own layout, colours and font, with ready-made styles and a live preview.
+- **Subtitles** from OpenSubtitles, SubDL and LegendasDivx.pt, Portugal Portuguese first. **Automatic sync** listens to the audio and fixes out-of-sync subtitles; manual delay controls are still there. Optional **translation to Portugal Portuguese** with your own free Gemini key.
+- **Stremio addons**: paste a `manifest.json` URL; stream links show up in the details panel, episode by episode for series.
+- **Less dependent on Real-Debrid**: if Real-Debrid fails, the player tries a direct addon link. You can also untick **Real-Debrid** in "Addon streams" to play torrents with the built-in P2P player (your IP is then visible to other peers).
 - **Prowlarr + Real-Debrid**: search your indexers and play files that are ready in your Real-Debrid account.
 - **Live TV** by country, with a **TV guide** for Portuguese channels: on now, a week-long grid, reminders and RTP Play catch-up.
 - **Music** like Spotify: search, albums, your own playlists and liked songs, Spotify playlist import, previews and full playback with Premium.
@@ -95,6 +103,8 @@ Nothing to start: TV, music previews, free books and subtitles work without acco
 | **TMDB** | Catalog data and artwork (can come with an invite) |
 | **Prowlarr** | Search your indexers |
 | **OpenSubtitles** (optional) | More subtitle results |
+| **SubDL**, **LegendasDivx.pt** (optional) | More Portuguese subtitles |
+| **Gemini** (optional, free key) | Translate subtitles to Portugal Portuguese |
 | **Spotify Premium** (optional) | Full music playback inside the app |
 
 ## Privacy and disclaimer
@@ -103,4 +113,4 @@ API keys and passwords are stored encrypted on your computer.
 
 StreamNexus does not host or distribute media. It shows metadata from public APIs, embeds third-party players and connects to the services you configure. You are responsible for what you access and for following the law and each service's terms.
 
-StreamNexus is an independent project, not affiliated with TMDB, Real-Debrid, Prowlarr, OpenSubtitles, Spotify, Apple, the Internet Archive, Open Library, Project Gutenberg, Standard Ebooks, Wikisource, HathiTrust, LibriVox, Audius, iptv-org, M3UPT, RTP, castlabs or any site mentioned above.
+StreamNexus is an independent project, not affiliated with TMDB, Real-Debrid, Prowlarr, OpenSubtitles, SubDL, LegendasDivx.pt, Google, Netflix, Disney+, HBO Max, Prime Video, SkyShowtime, Spotify, Apple, the Internet Archive, Open Library, Project Gutenberg, Standard Ebooks, Wikisource, HathiTrust, LibriVox, Audius, iptv-org, M3UPT, RTP, castlabs or any site mentioned above.
