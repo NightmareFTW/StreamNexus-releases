@@ -34,7 +34,7 @@ Series with season and episode navigation, resume and next-episode countdown.
 
 ### Live TV and TV guide
 ![Live TV](screenshots/04-tv.png)
-Live channels by country. Portuguese channels get a programme guide: what is on now, a grid from yesterday to next week, reminders, and past RTP shows in RTP Play.
+Live channels by country, with a programme guide for about 70 countries: what is on now, a grid (from yesterday up to a week ahead in Portugal, two to three days elsewhere) and reminders. Past RTP shows can be watched again in RTP Play.
 
 ### Music
 ![Music](screenshots/05-music.png)
@@ -86,7 +86,7 @@ Updates, title language, invites, streaming services, connections, account and c
 - **Stremio addons**: paste a `manifest.json` URL; stream links show up in the details panel, episode by episode for series.
 - **Less dependent on Real-Debrid**: if Real-Debrid fails, the player tries a direct addon link. You can also untick **Real-Debrid** in "Addon streams" to play torrents with the built-in P2P player (your IP is then visible to other peers).
 - **Prowlarr + Real-Debrid**: search your indexers and play files that are ready in your Real-Debrid account.
-- **Live TV** by country, with a **TV guide** for Portuguese channels: on now, a week-long grid, reminders and RTP Play catch-up.
+- **Live TV** by country, with a **TV guide** for about 70 countries (on now, grid, reminders) and RTP Play catch-up for RTP channels.
 - **Music** like Spotify: search, albums, your own playlists and liked songs, Spotify playlist import, previews and full playback with Premium.
 - **Books and audiobooks**: free legal sources, your own OPDS catalogs (Calibre-Web, Kavita, Komga…), and an **in-app EPUB/PDF reader** with read aloud.
 - **Optional account** to keep your household's profiles on any PC, and an **invite code** to share your setup (encrypted, with a PIN sent separately).

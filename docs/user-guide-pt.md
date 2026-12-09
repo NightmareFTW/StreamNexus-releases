@@ -20,7 +20,7 @@ A StreamNexus junta filmes, séries, TV, música e livros numa só app para Wind
 |---|---|
 | **Início** | Calendário de estreias, sugestões e o widget de música |
 | **Filmes e Séries** | Catálogo completo, trailers e onde ver em Portugal |
-| **TV** | Canais em directo por país e, nos canais portugueses, guia de programação com "A dar agora", lembretes e "Rever na RTP Play" |
+| **TV** | Canais em directo por país, com guia de programação em cerca de 70 países ("A dar agora", grelha e lembretes); nos canais da RTP, "Rever na RTP Play" |
 | **Música** | Pesquisa, álbuns, as tuas playlists e "Músicas de que gostas", com excertos de 30 segundos e faixas completas gratuitas quando existem |
 | **Livros** | Descoberta de livros, a tua estante de leitura e livros gratuitos e legais (Internet Archive, Open Library, Project Gutenberg, Standard Ebooks, Wikisource, HathiTrust, LibriVox). O botão **Ler agora** abre o livro na app, com **ler em voz alta** |
 | **Legendas** | Legendas em português de Portugal primeiro, sem conta. A app ouve o áudio e acerta sozinha as legendas desfasadas; se precisares, o painel tem **Ajustar a sincronização à mão** |
