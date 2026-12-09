@@ -1,6 +1,6 @@
 # StreamNexus — guia rápido para a família (arquivado)
 
-> **Arquivado em dezembro de 2026.** Este guia era para a primeira instalação na família (v1.0). O guia atual, para qualquer pessoa, está em [docs/user-guide-pt.md](../user-guide-pt.md).
+> **Arquivado em Dezembro de 2026.** Este guia era para a primeira instalação na família (v1.0). O guia actual, para qualquer pessoa, está em [docs/user-guide-pt.md](../user-guide-pt.md).
 
 Isto leva uns 10 minutos e só se faz uma vez.
 
@@ -17,7 +17,7 @@ Quem te enviou a app deve ter-te dado duas coisas, **em mensagens separadas**:
 - um **código de convite** (começa por `SN1.`);
 - um **PIN**.
 
-Na primeira vez que abres a app aparece o ecrã **"Vamos ligar a StreamNexus"**. Cola o código, escreve o PIN e carrega em **Ativar convite**. Fica ligado o catálogo e as outras ligações que foram partilhadas contigo.
+Na primeira vez que abres a app aparece o ecrã **"Vamos ligar a StreamNexus"**. Cola o código, escreve o PIN e carrega em **Activar convite**. Fica ligado o catálogo e as outras ligações que foram partilhadas contigo.
 
 Se não tiveres código, podes carregar em **Configurar mais tarde**.
 
@@ -43,4 +43,4 @@ Cria o teu perfil (nome e avatar) no ecrã **Quem está a ver?**. Cada pessoa te
 
 - **"fetch failed" ou nada carrega:** confirma que tens internet e que o Tailscale está ligado (se estás a usar fontes partilhadas).
 - **O convite diz "PIN errado":** confirma o PIN e copia o código **inteiro**, sem espaços a mais.
-- **Atualizações:** a app avisa quando há uma versão nova; nas **Definições** podes procurar atualizações e instalar com um clique.
+- **Actualizações:** a app avisa quando há uma versão nova; nas **Definições** podes procurar actualizações e instalar com um clique.

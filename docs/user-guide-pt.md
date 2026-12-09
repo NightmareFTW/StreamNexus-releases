@@ -20,31 +20,31 @@ A StreamNexus junta filmes, séries, TV, música e livros numa só app para Wind
 |---|---|
 | **Início** | Calendário de estreias, sugestões e o widget de música |
 | **Filmes e Séries** | Catálogo completo, trailers e onde ver em Portugal |
-| **TV** | Canais em direto por país e, nos canais portugueses, guia de programação com "A dar agora", lembretes e "Rever na RTP Play" |
+| **TV** | Canais em directo por país e, nos canais portugueses, guia de programação com "A dar agora", lembretes e "Rever na RTP Play" |
 | **Música** | Pesquisa, álbuns, as tuas playlists e "Músicas de que gostas", com excertos de 30 segundos e faixas completas gratuitas quando existem |
 | **Livros** | Descoberta de livros, a tua estante de leitura e livros gratuitos e legais (Internet Archive, Open Library, Project Gutenberg, Standard Ebooks, Wikisource, HathiTrust, LibriVox). O botão **Ler agora** abre o livro na app, com **ler em voz alta** |
 | **Legendas** | Legendas em português de Portugal primeiro, sem conta. A app ouve o áudio e acerta sozinha as legendas desfasadas; se precisares, o painel tem **Ajustar a sincronização à mão** |
-| **Workshop** (página **Addons**) | O aspeto da app, por perfil: onde fica o menu, como se mostram os catálogos, cores claras, escuras ou de alto contraste, e estilos prontos. Passa o rato por uma opção para a veres antes de escolher |
+| **Workshop** (página **Addons**) | O aspecto da app, por perfil: onde fica o menu, como se mostram os catálogos, cores claras, escuras ou de alto contraste, e estilos prontos. Passa o rato por uma opção para a veres antes de escolher |
 
 ## 4. Para ter mais (opcional)
 
 Junta só o que te interessa, em **Definições**:
 
 - **Real-Debrid** (pago e pessoal): para ver filmes e séries a partir de torrents. Não partilhes a tua conta. Liga-a no cartão Real-Debrid do **Início**.
-- **Addons** (página **Addons**): cola o endereço `manifest.json` de um addon compatível com o Stremio. As ligações aparecem na ficha de cada título (nas séries, episódio a episódio). Se o Real-Debrid falhar, a app tenta sozinha um link direto de um addon. Em **Streams dos addons** podes tirar o visto **Real-Debrid** para ver torrents sem ele: nesse caso a app descarrega o vídeo de outras pessoas e partilha-o enquanto vês, e o teu endereço IP fica visível para elas.
+- **Addons** (página **Addons**): cola o endereço `manifest.json` de um addon compatível com o Stremio. As ligações aparecem na ficha de cada título (nas séries, episódio a episódio). Se o Real-Debrid falhar, a app tenta sozinha um link directo de um addon. Em **Streams dos addons** podes tirar o visto **Real-Debrid** para ver torrents sem ele: nesse caso a app descarrega o vídeo de outras pessoas e partilha-o enquanto vês, e o teu endereço IP fica visível para elas.
 - **Catálogos de livros (OPDS)** (página **Addons**): liga o teu servidor de livros (Calibre-Web, Kavita, Komga…). Os livros dele aparecem nas fontes de cada livro.
 - **Spotify Premium:** para ouvires as músicas completas dentro da app e importares as tuas playlists. Liga a conta na aba **Música**.
 - **OpenSubtitles:** a conta só dá acesso a mais algumas legendas.
 - **SubDL** e **LegendasDivx.pt:** mais legendas em português. O SubDL pede uma chave gratuita (subdl.com); o LegendasDivx pede o token do teu perfil de membro. Cola-os em **Definições → Integrações**.
 - **Tradução automática (Gemini):** com uma chave gratuita do Google AI Studio, o painel das legendas traduz para português de Portugal uma legenda em PT-BR ou inglês. Um filme demora 1 a 3 minutos e fica guardado para a próxima vez.
 
-## 5. Atualizações
+## 5. Actualizações
 
-A app procura versões novas quando arranca. Em **Definições → Atualizações** carrega em **Atualizar agora**: a app descarrega a versão nova, confirma que o ficheiro é o original e reabre já atualizada.
+A app procura versões novas quando arranca. Em **Definições → Actualizações** carrega em **Actualizar agora**: a app descarrega a versão nova, confirma que o ficheiro é o original e reabre já actualizada.
 
 ## Se algo falhar
 
-- **Nada carrega ou aparece "fetch failed":** confirma que tens internet. Se usas fontes noutro computador (por exemplo através do Tailscale), confirma que essa ligação está ativa.
+- **Nada carrega ou aparece "fetch failed":** confirma que tens internet. Se usas fontes noutro computador (por exemplo através do Tailscale), confirma que essa ligação está activa.
 - **O convite diz "PIN errado":** confirma o PIN e copia o código **inteiro**, sem espaços a mais.
 - **Um canal de TV não abre:** as emissões públicas às vezes param. A app esconde sozinha os canais que estão em baixo; experimenta outro canal.
 - **"Rever na RTP Play" mostra um aviso de cookies:** aceita uma vez e a escolha fica guardada.
