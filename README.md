@@ -1,5 +1,7 @@
 # StreamNexus
 
+**English** · [Português](README.pt.md)
+
 StreamNexus is a personal desktop media hub for Windows. Movies, series, live TV, music and books in one app, with stream links from Stremio addons, torrent search through Prowlarr and playback from your Real-Debrid library.
 
 This repository only hosts the Windows installers. The source code is private.
@@ -94,6 +96,7 @@ Updates, title language, invites, streaming services, connections, account and c
 - **Books and audiobooks**: free legal sources, your own OPDS catalogs (Calibre-Web, Kavita, Komga…), and an **in-app EPUB/PDF reader** with read aloud.
 - **Optional account** to keep your household's profiles on any PC, and an **invite code** to share your setup (encrypted, with a PIN sent separately).
 - **In-app updates**, verified with SHA-256.
+- **Christmas**: from 1 December to 6 January, a hat on the logo and snow at the top of the window (turn it off in Settings → General).
 - **Adult tab, off by default.** Only enable it if you are of legal age in your country.
 
 ## What you need
