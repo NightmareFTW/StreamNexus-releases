@@ -79,7 +79,8 @@ Updates, title language, invites, streaming services, connections, account and c
 ## Features
 
 - **Movies and series** from TMDB, with genres, infinite scroll, a release calendar and notifications when a new episode comes out.
-- **Profiles** with avatars and a kids profile; each person has their own history, list and preferences.
+- **Profiles** with avatars and a kids profile; each person has their own history, list and preferences, optionally sent to **Trakt**.
+- **App language**: Portuguese (Portugal), English, Spanish, French or German, for the whole app. Plus **interface size**, **couch mode** (arrow keys or a remote) and a **saga** row on a film's page.
 - **Built-in player**: plays the file directly when it can, converts it with FFmpeg when it can't, resumes where you stopped, audio track and quality choice (original / 1080p / 720p), next episode with countdown, and **Open in VLC**.
 - **Workshop**: give each profile its own layout, colours and font, with ready-made styles and a live preview.
 - **Subtitles** from OpenSubtitles, SubDL and LegendasDivx.pt, Portugal Portuguese first. **Automatic sync** listens to the audio and fixes out-of-sync subtitles; manual delay controls are still there. Optional **translation to Portugal Portuguese** with your own free Gemini key.

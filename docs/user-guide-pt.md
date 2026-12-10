@@ -24,6 +24,7 @@ A StreamNexus junta filmes, séries, TV, música e livros numa só app para Wind
 | **Música** | Pesquisa, álbuns, as tuas playlists e "Músicas de que gostas", com excertos de 30 segundos e faixas completas gratuitas quando existem |
 | **Livros** | Descoberta de livros, a tua estante de leitura e livros gratuitos e legais (Internet Archive, Open Library, Project Gutenberg, Standard Ebooks, Wikisource, HathiTrust, LibriVox). O botão **Ler agora** abre o livro na app, com **ler em voz alta** |
 | **Legendas** | Legendas em português de Portugal primeiro, sem conta. A app ouve o áudio e acerta sozinha as legendas desfasadas; se precisares, o painel tem **Ajustar a sincronização à mão** |
+| **Definições → Geral** | A **língua da app** (português, inglês, espanhol, francês ou alemão), o **tamanho da interface** e o **modo sofá**, para andar pela app com as setas do teclado ou do comando |
 | **Workshop** (página **Addons**) | O aspecto da app, por perfil: onde fica o menu, como se mostram os catálogos, cores claras, escuras ou de alto contraste, e estilos prontos. Passa o rato por uma opção para a veres antes de escolher |
 
 ## 4. Para ter mais (opcional)
@@ -36,6 +37,7 @@ Junta só o que te interessa, em **Definições**:
 - **Spotify Premium:** para ouvires as músicas completas dentro da app e importares as tuas playlists. Liga a conta na aba **Música**.
 - **OpenSubtitles:** a conta só dá acesso a mais algumas legendas.
 - **SubDL** e **LegendasDivx.pt:** mais legendas em português. O SubDL pede uma chave gratuita (subdl.com); o LegendasDivx pede o token do teu perfil de membro. Cola-os em **Definições → Integrações**.
+- **Trakt:** o que vês fica também no histórico do Trakt. Cria uma app gratuita em trakt.tv/oauth/applications (Redirect URI: `urn:ietf:wg:oauth:2.0:oob`), cola o Client ID e o Client Secret em **Definições → Ligações**, e depois cada perfil liga a sua conta.
 - **Tradução automática (Gemini):** com uma chave gratuita do Google AI Studio, o painel das legendas traduz para português de Portugal uma legenda em PT-BR ou inglês. Um filme demora 1 a 3 minutos e fica guardado para a próxima vez.
 
 ## 5. Actualizações
