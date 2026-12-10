@@ -106,7 +106,7 @@ Nothing to start: TV, music previews, free books, subtitles and the pre-installe
 | Service | What it is for |
 |---|---|
 | **Real-Debrid** (paid, personal) | Play movies and series from torrents |
-| **TMDB** | Catalog data and artwork (can come with an invite) |
+| **TMDB** (optional) | Catalog data and artwork. A key is already included; add your own only if you want |
 | **Prowlarr** | Search your indexers |
 | **OpenSubtitles** (optional) | More subtitle results |
 | **SubDL**, **LegendasDivx.pt** (optional) | More Portuguese subtitles |

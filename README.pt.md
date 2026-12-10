@@ -106,7 +106,7 @@ Nada para começar: a TV, os excertos de música, os livros gratuitos, as legend
 | Serviço | Para que serve |
 |---|---|
 | **Real-Debrid** (pago, pessoal) | Ver filmes e séries a partir de torrents |
-| **TMDB** | Dados do catálogo e imagens (pode vir num convite) |
+| **TMDB** (opcional) | Dados do catálogo e imagens. A app já traz uma chave; junta a tua só se quiseres |
 | **Prowlarr** | Pesquisar nos teus indexadores |
 | **OpenSubtitles** (opcional) | Mais resultados de legendas |
 | **SubDL**, **LegendasDivx.pt** (opcional) | Mais legendas em português |
