@@ -4,7 +4,7 @@ A StreamNexus junta filmes, séries, TV, música e livros numa só app para Wind
 
 ## 1. Instalar
 
-1. Descarrega o `StreamNexus-Setup-….exe` da página de [Releases](https://github.com/NightmareFTW/StreamNexus-releases/releases/latest) e abre-o.
+1. Abre a [última versão](https://github.com/NightmareFTW/StreamNexus-releases/releases/latest). Em baixo, em **Assets**, carrega em `StreamNexus-Setup-….exe` para o descarregar e abre-o.
 2. Pode aparecer o aviso **"O Windows protegeu o seu PC"**, porque o instalador ainda não tem assinatura digital. Carrega em **Mais informações** e depois em **Executar mesmo assim**.
 3. Segue o instalador e abre a StreamNexus.
 
@@ -24,7 +24,8 @@ A StreamNexus junta filmes, séries, TV, música e livros numa só app para Wind
 | **Música** | Pesquisa, álbuns, as tuas playlists e "Músicas de que gostas", com excertos de 30 segundos e faixas completas gratuitas quando existem |
 | **Livros** | Descoberta de livros, a tua estante de leitura e livros gratuitos e legais (Internet Archive, Open Library, Project Gutenberg, Standard Ebooks, Wikisource, HathiTrust, LibriVox). O botão **Ler agora** abre o livro na app, com **ler em voz alta** |
 | **Legendas** | Legendas em português de Portugal primeiro, sem conta. A app ouve o áudio e acerta sozinha as legendas desfasadas; se precisares, o painel tem **Ajustar a sincronização à mão** |
-| **Definições → Geral** | A **língua da app** (português, inglês, espanhol, francês ou alemão), o **tamanho da interface** e o **modo sofá**, para andar pela app com as setas do teclado ou do comando |
+| **Addons** | O **Torrentio** e o **PlavioHD** já vêm instalados: as ligações de vídeo aparecem na ficha de cada filme ou série. O PlavioHD dá ligações directas, sem conta; o Torrentio dá torrents, que tocam com o Real-Debrid ou no leitor P2P. Se não os quiseres, remove-os na página **Addons** |
+| **Definições → Geral** | A **língua da app** (português, inglês, espanhol, francês ou alemão), o **tamanho da interface**, o **modo sofá** (para andar pela app com as setas do teclado ou do comando) e a opção de desligar o gorro e a neve do Natal |
 | **Workshop** (página **Addons**) | O aspecto da app, por perfil: onde fica o menu, como se mostram os catálogos, cores claras, escuras ou de alto contraste, e estilos prontos. Passa o rato por uma opção para a veres antes de escolher |
 
 ## 4. Para ter mais (opcional)
@@ -32,12 +33,12 @@ A StreamNexus junta filmes, séries, TV, música e livros numa só app para Wind
 Junta só o que te interessa, em **Definições**:
 
 - **Real-Debrid** (pago e pessoal): para ver filmes e séries a partir de torrents. Não partilhes a tua conta. Liga-a no cartão Real-Debrid do **Início**.
-- **Addons** (página **Addons**): cola o endereço `manifest.json` de um addon compatível com o Stremio. As ligações aparecem na ficha de cada título (nas séries, episódio a episódio). Se o Real-Debrid falhar, a app tenta sozinha um link directo de um addon. Em **Streams dos addons** podes tirar o visto **Real-Debrid** para ver torrents sem ele: nesse caso a app descarrega o vídeo de outras pessoas e partilha-o enquanto vês, e o teu endereço IP fica visível para elas.
+- **Mais addons** (página **Addons**): cola o endereço `manifest.json` de um addon compatível com o Stremio. Nos addons com muitos catálogos (por exemplo, o TvVoo), **Todos os catálogos** põe-nos todos na mesma secção de uma vez. As ligações aparecem na ficha de cada título (nas séries, episódio a episódio). Se o Real-Debrid falhar, a app tenta sozinha um link directo de um addon. Em **Streams dos addons** podes tirar o visto **Real-Debrid** para ver torrents sem ele: nesse caso a app descarrega o vídeo de outras pessoas e partilha-o enquanto vês, e o teu endereço IP fica visível para elas.
 - **Catálogos de livros (OPDS)** (página **Addons**): liga o teu servidor de livros (Calibre-Web, Kavita, Komga…). Os livros dele aparecem nas fontes de cada livro.
 - **Spotify Premium:** para ouvires as músicas completas dentro da app e importares as tuas playlists. Liga a conta na aba **Música**.
 - **OpenSubtitles:** a conta só dá acesso a mais algumas legendas.
 - **SubDL** e **LegendasDivx.pt:** mais legendas em português. O SubDL pede uma chave gratuita (subdl.com); o LegendasDivx pede o token do teu perfil de membro. Cola-os em **Definições → Integrações**.
-- **Trakt:** o que vês fica também no histórico do Trakt. Em **Definições → Ligações**, carrega em **Ligar a conta Trakt**, escreve no site do Trakt o código que aparece e aceita. Cada perfil liga a sua conta.
+- **Trakt:** o que vês fica também no histórico do Trakt, e o que já tinhas no Trakt (vistos, a meio e watchlist) aparece na app. Em **Definições → Ligações**, carrega em **Ligar a conta Trakt**, escreve no site do Trakt o código que aparece e aceita. Cada perfil liga a sua conta.
 - **Tradução automática (Gemini):** com uma chave gratuita do Google AI Studio, o painel das legendas traduz para português de Portugal uma legenda em PT-BR ou inglês. Um filme demora 1 a 3 minutos e fica guardado para a próxima vez.
 
 ## 5. Actualizações

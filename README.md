@@ -6,7 +6,9 @@ This repository only hosts the Windows installers. The source code is private.
 
 ## Download
 
-Get `StreamNexus-Setup-<version>.exe` from the **[latest release](https://github.com/NightmareFTW/StreamNexus-releases/releases/latest)** and run it.
+1. Open the **[latest release](https://github.com/NightmareFTW/StreamNexus-releases/releases/latest)**.
+2. Under **Assets**, click `StreamNexus-Setup-<version>.exe` to download it.
+3. Run it and follow the installer.
 
 The installer is not code-signed yet, so Windows SmartScreen may show a warning: click **More info → Run anyway**.
 
@@ -54,7 +56,7 @@ In-app EPUB and PDF reader: two pages side by side, themes, font size, contents,
 
 ### Addons
 ![Addons](screenshots/07-addons.png)
-Any Stremio-compatible addon (Torrentio, TvVoo and others), with catalogs per page and a share button, plus OPDS book catalogs.
+Any Stremio-compatible addon. **Torrentio** and **PlavioHD** come pre-installed, so stream links work from the first start; add others (TvVoo and more) with a `manifest.json` URL. Catalogs go to the page you choose, one by one or all at once, and OPDS book catalogs live here too.
 
 ### Workshop
 ![Workshop](screenshots/13-workshop.png)
@@ -79,12 +81,12 @@ Updates, title language, invites, streaming services, connections, account and c
 ## Features
 
 - **Movies and series** from TMDB, with genres, infinite scroll, a release calendar and notifications when a new episode comes out.
-- **Profiles** with avatars and a kids profile; each person has their own history, list and preferences, optionally sent to **Trakt**.
+- **Profiles** with avatars and a kids profile; each person has their own history, list and preferences, optionally synced with **Trakt** both ways (watched, in progress, watchlist).
 - **App language**: Portuguese (Portugal), English, Spanish, French or German, for the whole app. Plus **interface size**, **couch mode** (arrow keys or a remote) and a **saga** row on a film's page.
 - **Built-in player**: plays the file directly when it can, converts it with FFmpeg when it can't, resumes where you stopped, audio track and quality choice (original / 1080p / 720p), next episode with countdown, and **Open in VLC**.
 - **Workshop**: give each profile its own layout, colours and font, with ready-made styles and a live preview.
 - **Subtitles** from OpenSubtitles, SubDL and LegendasDivx.pt, Portugal Portuguese first. **Automatic sync** listens to the audio and fixes out-of-sync subtitles; manual delay controls are still there. Optional **translation to Portugal Portuguese** with your own free Gemini key.
-- **Stremio addons**: paste a `manifest.json` URL; stream links show up in the details panel, episode by episode for series.
+- **Stremio addons**: Torrentio and PlavioHD pre-installed; paste a `manifest.json` URL for more. Stream links show up in the details panel, episode by episode for series.
 - **Less dependent on Real-Debrid**: if Real-Debrid fails, the player tries a direct addon link. You can also untick **Real-Debrid** in "Addon streams" to play torrents with the built-in P2P player (your IP is then visible to other peers).
 - **Prowlarr + Real-Debrid**: search your indexers and play files that are ready in your Real-Debrid account.
 - **Live TV** by country, with a **TV guide** for about 70 countries (on now, grid, reminders) and RTP Play catch-up for RTP channels.
@@ -96,7 +98,7 @@ Updates, title language, invites, streaming services, connections, account and c
 
 ## What you need
 
-Nothing to start: TV, music previews, free books and subtitles work without accounts. Add only the services you plan to use, in **Settings**:
+Nothing to start: TV, music previews, free books, subtitles and the pre-installed addons work without accounts. Add only the services you plan to use, in **Settings**:
 
 | Service | What it is for |
 |---|---|
