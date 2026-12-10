@@ -37,7 +37,7 @@ Junta só o que te interessa, em **Definições**:
 - **Spotify Premium:** para ouvires as músicas completas dentro da app e importares as tuas playlists. Liga a conta na aba **Música**.
 - **OpenSubtitles:** a conta só dá acesso a mais algumas legendas.
 - **SubDL** e **LegendasDivx.pt:** mais legendas em português. O SubDL pede uma chave gratuita (subdl.com); o LegendasDivx pede o token do teu perfil de membro. Cola-os em **Definições → Integrações**.
-- **Trakt:** o que vês fica também no histórico do Trakt. Cria uma app gratuita em trakt.tv/oauth/applications (Redirect URI: `urn:ietf:wg:oauth:2.0:oob`), cola o Client ID e o Client Secret em **Definições → Ligações**, e depois cada perfil liga a sua conta.
+- **Trakt:** o que vês fica também no histórico do Trakt. Em **Definições → Ligações**, carrega em **Ligar a conta Trakt**, escreve no site do Trakt o código que aparece e aceita. Cada perfil liga a sua conta.
 - **Tradução automática (Gemini):** com uma chave gratuita do Google AI Studio, o painel das legendas traduz para português de Portugal uma legenda em PT-BR ou inglês. Um filme demora 1 a 3 minutos e fica guardado para a próxima vez.
 
 ## 5. Actualizações
