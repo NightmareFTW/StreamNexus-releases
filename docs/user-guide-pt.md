@@ -1,12 +1,14 @@
 # StreamNexus — guia de instalação e primeiros passos
 
-A StreamNexus junta filmes, séries, TV, música e livros numa só app para Windows. Muita coisa funciona logo, sem contas nem configurações. As contas de outros serviços servem só para acrescentar mais conteúdo.
+A StreamNexus junta filmes, séries, TV, música e livros numa só app para Windows e Mac (Apple Silicon). Muita coisa funciona logo, sem contas nem configurações. As contas de outros serviços servem só para acrescentar mais conteúdo.
 
 ## 1. Instalar
 
 1. Abre a [última versão](https://github.com/NightmareFTW/StreamNexus-releases/releases/latest). Em baixo, em **Assets**, carrega em `StreamNexus-Setup-….exe` para o descarregar e abre-o.
 2. Pode aparecer o aviso **"O Windows protegeu o seu PC"**, porque o instalador ainda não tem assinatura digital. Carrega em **Mais informações** e depois em **Executar mesmo assim**.
 3. Segue o instalador e abre a StreamNexus.
+
+**No Mac:** segue os passos de [instalação no Mac](../README.pt.md#mac-apple-silicon-m1-ou-mais-recente) do README.
 
 ## 2. Primeiro arranque
 
@@ -43,7 +45,7 @@ Junta só o que te interessa, em **Definições**:
 
 ## 5. Actualizações
 
-A app procura versões novas quando arranca. Em **Definições → Actualizações** carrega em **Actualizar agora**: a app descarrega a versão nova, confirma que o ficheiro é o original e reabre já actualizada.
+A app procura versões novas quando arranca. Em **Definições → Actualizações** carrega em **Actualizar agora**: a app descarrega a versão nova, confirma que o ficheiro é o original e reabre já actualizada. No Mac, abre o `.dmg` novo: arrasta a StreamNexus para Aplicações para substituir a antiga.
 
 ## Se algo falhar
 

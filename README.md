@@ -2,11 +2,13 @@
 
 **English** · [Português](README.pt.md)
 
-StreamNexus is a personal desktop media hub for Windows. Movies, series, live TV, music and books in one app, with stream links from Stremio addons, torrent search through Prowlarr and playback from your Real-Debrid library.
+StreamNexus is a personal desktop media hub for Windows and Mac (Apple Silicon). Movies, series, live TV, music and books in one app, with stream links from Stremio addons, torrent search through Prowlarr and playback from your Real-Debrid library.
 
-This repository only hosts the Windows installers. The source code is private.
+This repository only hosts the installers (Windows and Mac). The source code is private.
 
 ## Download
+
+### Windows
 
 1. Open the **[latest release](https://github.com/NightmareFTW/StreamNexus-releases/releases/latest)**.
 2. Under **Assets**, click `StreamNexus-Setup-<version>.exe` to download it.
@@ -14,11 +16,19 @@ This repository only hosts the Windows installers. The source code is private.
 
 The installer is not code-signed yet, so Windows SmartScreen may show a warning: click **More info → Run anyway**.
 
+### Mac (Apple Silicon: M1 or newer)
+
+1. Open the **[releases page](https://github.com/NightmareFTW/StreamNexus-releases/releases)** and pick the newest version that has `StreamNexus-<version>-arm64.dmg` under **Assets** (not every version has a Mac build). Download it.
+2. Open the `.dmg` and drag **StreamNexus** onto **Applications**.
+3. Open StreamNexus from Applications. The app is not signed by Apple, so the first time macOS blocks it: click **Done**, go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to the StreamNexus message, then confirm. You only do this once.
+
+If macOS says the app "is damaged and can't be opened", open **Terminal**, run `xattr -cr /Applications/StreamNexus.app` and open it again. Intel Macs are not supported.
+
 New to StreamNexus? Follow the **[installation and first steps guide (Portuguese)](docs/user-guide-pt.md)**. Much of the app works right away, with no accounts. The old family guide is [archived](docs/archive/family-guide-pt.md).
 
 ## Updates
 
-The app checks this repository for new versions when it starts. Go to **Settings → Updates → Update now**: it downloads the installer, checks it against the SHA-256 digest GitHub publishes for the file, installs it and reopens the app on its own.
+The app checks this repository for new versions when it starts. Go to **Settings → Updates → Update now**: it downloads the installer, checks it against the SHA-256 digest GitHub publishes for the file, installs it and reopens the app on its own. On a Mac the app downloads and checks the new `.dmg` and opens it: drag StreamNexus onto Applications again to replace the old copy.
 
 ---
 

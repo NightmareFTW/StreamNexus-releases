@@ -2,11 +2,13 @@
 
 [English](README.md) · **Português**
 
-A StreamNexus é um centro multimédia pessoal para Windows. Filmes, séries, TV em directo, música e livros numa só app, com ligações de vídeo de addons do Stremio, pesquisa de torrents através do Prowlarr e reprodução a partir da tua biblioteca do Real-Debrid.
+A StreamNexus é um centro multimédia pessoal para Windows e Mac (Apple Silicon). Filmes, séries, TV em directo, música e livros numa só app, com ligações de vídeo de addons do Stremio, pesquisa de torrents através do Prowlarr e reprodução a partir da tua biblioteca do Real-Debrid.
 
-Este repositório tem só os instaladores para Windows. O código-fonte é privado.
+Este repositório tem só os instaladores (Windows e Mac). O código-fonte é privado.
 
 ## Descarregar
+
+### Windows
 
 1. Abre a **[última versão](https://github.com/NightmareFTW/StreamNexus-releases/releases/latest)**.
 2. Em **Assets**, carrega em `StreamNexus-Setup-<versão>.exe` para o descarregar.
@@ -14,11 +16,19 @@ Este repositório tem só os instaladores para Windows. O código-fonte é priva
 
 O instalador ainda não tem assinatura digital, por isso o Windows SmartScreen pode mostrar um aviso: carrega em **Mais informações → Executar mesmo assim**.
 
+### Mac (Apple Silicon: M1 ou mais recente)
+
+1. Abre a **[página das versões](https://github.com/NightmareFTW/StreamNexus-releases/releases)** e escolhe a versão mais recente que tenha `StreamNexus-<versão>-arm64.dmg` em **Assets** (nem todas as versões têm Mac). Descarrega-o.
+2. Abre o `.dmg` e arrasta a **StreamNexus** para **Aplicações**.
+3. Abre a StreamNexus a partir de Aplicações. A app não tem assinatura da Apple, por isso da primeira vez o macOS bloqueia-a: carrega em **Concluído**, vai a **Definições do Sistema → Privacidade e segurança**, desce até ao fim e carrega no botão para abrir mesmo assim, ao lado da mensagem sobre a StreamNexus; depois confirma. Só é preciso uma vez.
+
+Se o macOS disser que a app "está danificada e não pode ser aberta", abre o **Terminal**, corre `xattr -cr /Applications/StreamNexus.app` e abre-a outra vez. Os Mac com processador Intel não são suportados.
+
 É a primeira vez que usas a StreamNexus? Segue o **[guia de instalação e primeiros passos](docs/user-guide-pt.md)**. Muita coisa funciona logo, sem contas. O antigo guia da família está [arquivado](docs/archive/family-guide-pt.md).
 
 ## Actualizações
 
-A app procura versões novas neste repositório quando arranca. Vai a **Definições → Actualizações → Actualizar agora**: a app descarrega o instalador, confirma-o com o resumo SHA-256 que o GitHub publica para o ficheiro, instala-o e reabre sozinha.
+A app procura versões novas neste repositório quando arranca. Vai a **Definições → Actualizações → Actualizar agora**: a app descarrega o instalador, confirma-o com o resumo SHA-256 que o GitHub publica para o ficheiro, instala-o e reabre sozinha. No Mac, a app descarrega e confirma o `.dmg` novo e abre-o: arrasta outra vez a StreamNexus para Aplicações, para substituir a antiga.
 
 ---
 
