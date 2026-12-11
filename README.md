@@ -125,6 +125,10 @@ Nothing to start: TV, music previews, free books, subtitles and the pre-installe
 
 ## Privacy and disclaimer
 
+See the [privacy policy](PRIVACY.md).
+
+StreamNexus uses Trakt but is not endorsed or certified by Trakt.
+
 API keys and passwords are stored encrypted on your computer.
 
 StreamNexus does not host or distribute media. It shows metadata from public APIs, embeds third-party players and connects to the services you configure. You are responsible for what you access and for following the law and each service's terms.
