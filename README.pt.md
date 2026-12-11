@@ -105,6 +105,7 @@ Actualizações, língua dos títulos, convites, serviços de streaming, ligaç�
 - **Música** como no Spotify: pesquisa, álbuns, as tuas playlists e músicas de que gostas, importação de playlists do Spotify, excertos e reprodução completa com Premium.
 - **Livros e audiolivros**: fontes gratuitas e legais, os teus catálogos OPDS (Calibre-Web, Kavita, Komga…) e um **leitor de EPUB/PDF** dentro da app com leitura em voz alta.
 - **Conta opcional** para teres os perfis da casa em qualquer computador, e um **código de convite** para partilhar a tua configuração (cifrado, com um PIN enviado à parte).
+- **Falar com o administrador**: com uma conta StreamNexus, envia uma mensagem em Definições → Contacto e vê lá as respostas. Só tu e o administrador as vêem.
 - **Actualizações dentro da app**, confirmadas com SHA-256.
 - **Natal**: de 1 de Dezembro a 6 de Janeiro, gorro no logótipo e neve no topo da janela (desliga-se em Definições → Geral).
 - **Aba de adultos, desligada por omissão.** Só a ligues se fores maior de idade no teu país.
