@@ -13,6 +13,7 @@ A StreamNexus junta filmes, séries, TV, música e livros numa só app para Wind
 ## 2. Primeiro arranque
 
 - **Conta (opcional):** escolhe **Entrar** ou **Criar conta** se quiseres os perfis da casa (histórico, lista e preferências) em mais do que um computador. Se só queres ver alguma coisa, escolhe **Entrar como convidado**: entras logo, sem conta nem código de convite, mas nada fica guardado (o histórico e a lista apagam-se ao sair). Podes criar conta mais tarde em **Definições → Conta**. Se já usavas perfis neste computador sem conta, aparece também **Usar os perfis guardados neste PC**.
+- **Falar com o administrador:** com a conta iniciada, em **Definições → Contacto** podes enviar uma mensagem a quem gere a StreamNexus e ver as respostas.
 - **Código de convite (opcional):** se alguém te deu um código que começa por `SN1.` e um PIN, cola-os no ecrã **"Vamos ligar a StreamNexus"**. As ligações dessa pessoa ficam configuradas de uma vez. Se não tens código, carrega em **Configurar mais tarde**.
 - **Perfis:** no ecrã **"Quem está a ver?"** cria o teu perfil, com nome e avatar. Cada pessoa tem o seu histórico, a sua lista e as suas preferências. Também há perfis para crianças.
 
