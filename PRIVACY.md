@@ -12,9 +12,11 @@ If a profile connects to Trakt, StreamNexus sends watched movies and episodes an
 
 ## StreamNexus account (optional)
 
-If you create an account, we store your email, a password hash, and your profiles' history, lists and preferences on Cloudflare, to keep your computers in sync. We also keep sign-in sessions and short-lived records of sign-in attempts to protect the account. The account administrator can see your email, creation and last sign-in dates and number of profiles, but not your profile data. API keys and service credentials are never synced.
+If you create an account, we store your email, a password hash, and your profiles' history, lists and preferences on Cloudflare, to keep your computers in sync. We also keep sign-in sessions and short-lived records of sign-in attempts to protect the account. The account administrator can see your email, creation and last sign-in dates and number of profiles and open sessions, but not your profile data. API keys and service credentials are never synced.
 
 This data is kept until you delete the account. Deleting the account in the app also deletes this data.
+
+If you send a message to the administrator from the app, we store its subject and text, the app version, the operating system and the time, linked to your account. Only you and the administrator can read it. Messages are kept until the administrator deletes them or you delete your account.
 
 ## Other services
 
