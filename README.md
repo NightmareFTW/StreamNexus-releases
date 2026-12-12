@@ -66,6 +66,10 @@ Free, legal sources for each book (Internet Archive, Open Library, Project Guten
 ![Book reader](screenshots/12-book-reader.png)
 In-app EPUB and PDF reader: two pages side by side, themes, font size, contents, and read aloud.
 
+### Audiobooks
+![Audiobooks](screenshots/15-audiobooks.png)
+Free LibriVox audiobooks with "Continue listening", and your **Audible** books, which play in the app's own player with cover, chapters, speed, bookmarks and time left (on Windows, Dolby Atmos books too).
+
 ### Addons
 ![Addons](screenshots/07-addons.png)
 Any Stremio-compatible addon. **Torrentio** and **PlavioHD** come pre-installed, so stream links work from the first start; add others (TvVoo and more) with a `manifest.json` URL. Catalogs go to the page you choose, one by one or all at once, and OPDS book catalogs live here too.
@@ -82,7 +86,7 @@ One search across movies and series.
 
 ### Details
 ![Details](screenshots/09-detail-modal.png)
-Ratings, trailer, where to watch in Portugal, your list, and stream links from your addons.
+Ratings, trailer, where to watch in Portugal, your list, and stream links from your addons. **Watch now** opens the movie or episode directly in the service you already pay for (Netflix, HBO Max, Disney+…), with a loading screen showing the cover and synopsis while the video gets ready.
 
 ### Settings
 ![Settings](screenshots/10-settings.png)
@@ -98,16 +102,18 @@ Updates, title language, invites, streaming services, connections, account and c
 - **Built-in player**: plays the file directly when it can, converts it with FFmpeg when it can't, resumes where you stopped, audio track and quality choice (original / 1080p / 720p), next episode with countdown, and **Open in VLC**.
 - **Workshop**: give each profile its own layout, colours and font, with ready-made styles and a live preview.
 - **Subtitles** from OpenSubtitles, SubDL and LegendasDivx.pt, Portugal Portuguese first. **Automatic sync** listens to the audio and fixes out-of-sync subtitles; manual delay controls are still there. Optional **translation to Portugal Portuguese** with your own free Gemini key.
-- **Stremio addons**: Torrentio and PlavioHD pre-installed; paste a `manifest.json` URL for more. Stream links show up in the details panel, episode by episode for series.
+- **Streaming services you already pay for** (Netflix, HBO Max, Disney+, Prime Video, Apple TV+, SkyShowtime…) inside the app: **Watch now** goes straight to the chosen movie or episode and starts it. While it loads you see the cover, the synopsis and the episode name. The app learns which profile you pick in each service and picks it by itself next time.
+- **Audible**: connect your account once and your audiobooks show up in **Books → Audiobooks**, with a full player (chapters, speed, bookmarks, time left, cover) that resumes where you stopped, on your phone too. On Windows, Dolby Atmos books play as well (needs Microsoft Edge, which comes with Windows).
+- **Stremio addons**: Torrentio and PlavioHD pre-installed; paste a `manifest.json` URL for more. Stream links show up in the details panel, episode by episode for series, grouped by addon and sorted by seeders. Addon catalogs also show up in **search** and in the **Music** and **Books** tabs, and addon TV channels join the **TV guide** of the right country.
 - **Less dependent on Real-Debrid**: if Real-Debrid fails, the player tries a direct addon link. You can also untick **Real-Debrid** in "Addon streams" to play torrents with the built-in P2P player (your IP is then visible to other peers).
-- **Prowlarr + Real-Debrid**: search your indexers and play files that are ready in your Real-Debrid account.
+- **Prowlarr + Real-Debrid**: search your indexers (results by seeders, with an indexer filter) and play files that are ready in your Real-Debrid account.
 - **Live TV** by country, with a **TV guide** for about 70 countries (on now, grid, reminders) and RTP Play catch-up for RTP channels.
 - **Music** like Spotify: search, albums, your own playlists and liked songs, Spotify playlist import, previews and full playback with Premium.
-- **Books and audiobooks**: free legal sources, your own OPDS catalogs (Calibre-Web, Kavita, Komga…), and an **in-app EPUB/PDF reader** with read aloud.
+- **Books and audiobooks**: free legal sources, your own OPDS catalogs (Calibre-Web, Kavita, Komga…), an **in-app EPUB/PDF reader** with read aloud, and free LibriVox audiobooks.
 - **Optional account** to keep your household's profiles on any PC, and an **invite code** to share your setup (encrypted, with a PIN sent separately).
 - **Contact the administrator**: with a StreamNexus account, send a message from Settings → Contact and read the replies there. Only you and the administrator can see them.
 - **In-app updates**, verified with SHA-256.
-- **Christmas**: from 1 December to 6 January, a hat on the logo and snow at the top of the window (turn it off in Settings → General).
+- **Festive seasons** (Christmas, New Year, Carnival, Easter, Portuguese summer festivals, Halloween…): a touch on the logo, an animation at the top of the window and decorations on the "Welcome", invite and "Who's watching?" screens, like Christmas lights. Turn it off in Settings → General.
 - **Adult tab, off by default.** Only enable it if you are of legal age in your country.
 
 ## What you need
@@ -123,10 +129,14 @@ Nothing to start: TV, music previews, free books, subtitles and the pre-installe
 | **SubDL**, **LegendasDivx.pt** (optional) | More Portuguese subtitles |
 | **Gemini** (optional, free key) | Translate subtitles to Portugal Portuguese |
 | **Spotify Premium** (optional) | Full music playback inside the app |
+| **Netflix, HBO Max, Disney+…** (optional) | Watch what you already pay for inside the app |
+| **Audible** (optional) | Listen to the audiobooks you bought inside the app |
 
 ## Troubleshooting
 
 **Books stays on "Loading…" or says it couldn't connect to Open Library.** Some internet providers block `openlibrary.org`, where the books come from. Switch your computer's DNS to Cloudflare. Windows: **Settings → Network & internet →** your connection (Wi-Fi or Ethernet) **→ DNS server assignment → Edit → Manual**. Turn on **IPv4** (`1.1.1.1` and `1.0.0.1`) and **IPv6** (`2606:4700:4700::1111` and `2606:4700:4700::1001`); under "DNS over HTTPS" choose **On (automatic template)** and leave "Fallback to plaintext" off. Save and restart the app. If you use both Wi-Fi and cable, repeat for each. You can also change the DNS on your router, for the whole house.
+
+**A streaming service stays on the loading screen.** After a few seconds the service's page appears; carry on there. On a slow internet connection the video can take a while to start.
 
 ## Privacy and disclaimer
 
@@ -138,4 +148,4 @@ API keys and passwords are stored encrypted on your computer.
 
 StreamNexus does not host or distribute media. It shows metadata from public APIs, embeds third-party players and connects to the services you configure. You are responsible for what you access and for following the law and each service's terms.
 
-StreamNexus is an independent project, not affiliated with TMDB, Real-Debrid, Prowlarr, OpenSubtitles, SubDL, LegendasDivx.pt, Google, Netflix, Disney+, HBO Max, Prime Video, SkyShowtime, Spotify, Apple, the Internet Archive, Open Library, Project Gutenberg, Standard Ebooks, Wikisource, HathiTrust, LibriVox, Audius, iptv-org, M3UPT, RTP, castlabs or any site mentioned above.
+StreamNexus is an independent project, not affiliated with TMDB, Real-Debrid, Prowlarr, OpenSubtitles, SubDL, LegendasDivx.pt, Google, Netflix, Disney+, HBO Max, Prime Video, SkyShowtime, Audible, Amazon, Microsoft, Spotify, Apple, the Internet Archive, Open Library, Project Gutenberg, Standard Ebooks, Wikisource, HathiTrust, LibriVox, Audius, iptv-org, M3UPT, RTP, castlabs or any site mentioned above.
