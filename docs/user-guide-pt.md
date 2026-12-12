@@ -52,5 +52,6 @@ A app procura versões novas quando arranca. Em **Definições → Actualizaçõ
 
 - **Nada carrega ou aparece "fetch failed":** confirma que tens internet. Se usas fontes noutro computador (por exemplo através do Tailscale), confirma que essa ligação está activa.
 - **O convite diz "PIN errado":** confirma o PIN e copia o código **inteiro**, sem espaços a mais.
+- **Livros fica em "A carregar…" ou diz "Não foi possível ligar à Open Library":** alguns fornecedores de internet bloqueiam o `openlibrary.org`, de onde vêm os livros (o resto da app funciona). Muda o DNS do computador para o da Cloudflare. Windows: **Definições → Rede e Internet →** a tua ligação (Wi-Fi ou Ethernet) **→ Atribuição de servidor DNS → Editar → Manual**. Liga **IPv4** (`1.1.1.1` e `1.0.0.1`) e **IPv6** (`2606:4700:4700::1111` e `2606:4700:4700::1001`); em "DNS sobre HTTPS" escolhe **Activado (modelo automático)** e deixa "Reverter para texto não encriptado" desligado. Guarda e reinicia a app. Se usas Wi-Fi e cabo, repete em cada ligação. Também podes mudar o DNS no router, para a casa toda.
 - **Um canal de TV não abre:** as emissões públicas às vezes param. A app esconde sozinha os canais que estão em baixo; experimenta outro canal.
 - **"Rever na RTP Play" mostra um aviso de cookies:** aceita uma vez e a escolha fica guardada.

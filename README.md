@@ -124,6 +124,10 @@ Nothing to start: TV, music previews, free books, subtitles and the pre-installe
 | **Gemini** (optional, free key) | Translate subtitles to Portugal Portuguese |
 | **Spotify Premium** (optional) | Full music playback inside the app |
 
+## Troubleshooting
+
+**Books stays on "Loading…" or says it couldn't connect to Open Library.** Some internet providers block `openlibrary.org`, where the books come from. Switch your computer's DNS to Cloudflare. Windows: **Settings → Network & internet →** your connection (Wi-Fi or Ethernet) **→ DNS server assignment → Edit → Manual**. Turn on **IPv4** (`1.1.1.1` and `1.0.0.1`) and **IPv6** (`2606:4700:4700::1111` and `2606:4700:4700::1001`); under "DNS over HTTPS" choose **On (automatic template)** and leave "Fallback to plaintext" off. Save and restart the app. If you use both Wi-Fi and cable, repeat for each. You can also change the DNS on your router, for the whole house.
+
 ## Privacy and disclaimer
 
 See the [privacy policy](PRIVACY.md).

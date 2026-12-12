@@ -124,6 +124,12 @@ Nada para começar: a TV, os excertos de música, os livros gratuitos, as legend
 | **Gemini** (opcional, chave gratuita) | Traduzir legendas para português de Portugal |
 | **Spotify Premium** (opcional) | Música completa dentro da app |
 
+## Se algo falhar
+
+**Livros fica em "A carregar…" ou diz "Não foi possível ligar à Open Library".** Alguns fornecedores de internet bloqueiam o `openlibrary.org`, de onde vêm os livros. Muda o DNS do computador para o da Cloudflare. Windows: **Definições → Rede e Internet →** a tua ligação (Wi-Fi ou Ethernet) **→ Atribuição de servidor DNS → Editar → Manual**. Liga **IPv4** (`1.1.1.1` e `1.0.0.1`) e **IPv6** (`2606:4700:4700::1111` e `2606:4700:4700::1001`); em "DNS sobre HTTPS" escolhe **Activado (modelo automático)** e deixa "Reverter para texto não encriptado" desligado. Guarda e reinicia a app. Se usas Wi-Fi e cabo, repete em cada ligação. Também podes mudar o DNS no router, para a casa toda.
+
+Mais respostas no [guia](docs/user-guide-pt.md#se-algo-falhar).
+
 ## Privacidade e aviso legal
 
 As chaves de API e as palavras-passe ficam guardadas cifradas no teu computador.
