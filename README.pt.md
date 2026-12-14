@@ -18,11 +18,13 @@ O instalador ainda não tem assinatura digital, por isso o Windows SmartScreen p
 
 ### Mac (Apple Silicon: M1 ou mais recente)
 
-1. Abre a **[página das versões](https://github.com/NightmareFTW/StreamNexus-releases/releases)** e escolhe a versão mais recente que tenha `StreamNexus-<versão>-arm64.dmg` em **Assets** (nem todas as versões têm Mac). Descarrega-o.
-2. Abre o `.dmg` e arrasta a **StreamNexus** para **Aplicações**.
-3. Abre a StreamNexus a partir de Aplicações. A app não tem assinatura da Apple, por isso da primeira vez o macOS bloqueia-a: carrega em **Concluído**, vai a **Definições do Sistema → Privacidade e segurança**, desce até ao fim e carrega no botão para abrir mesmo assim, ao lado da mensagem sobre a StreamNexus; depois confirma. Só é preciso uma vez.
+A forma mais simples: abre o **Terminal**, cola esta linha e responde `s` às duas perguntas. O instalador confirma que o ficheiro é o original e não desliga nenhuma protecção do Mac.
 
-Se o macOS disser que a app "está danificada e não pode ser aberta", abre o **Terminal**, corre `xattr -cr /Applications/StreamNexus.app` e abre-a outra vez. Os Mac com processador Intel não são suportados.
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/NightmareFTW/StreamNexus-releases/main/install-mac.sh)"
+```
+
+Preferes fazer tudo à mão, ou queres saber porque é que o Mac avisa? Segue o **[guia de instalação no Mac, com imagens](docs/mac-install-pt.md)**. Os Mac com processador Intel não são suportados.
 
 É a primeira vez que usas a StreamNexus? Segue o **[guia de instalação e primeiros passos](docs/user-guide-pt.md)**. Muita coisa funciona logo, sem contas. O antigo guia da família está [arquivado](docs/archive/family-guide-pt.md).
 

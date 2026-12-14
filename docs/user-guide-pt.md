@@ -8,7 +8,7 @@ A StreamNexus junta filmes, séries, TV, música e livros numa só app para Wind
 2. Pode aparecer o aviso **"O Windows protegeu o seu PC"**, porque o instalador ainda não tem assinatura digital. Carrega em **Mais informações** e depois em **Executar mesmo assim**.
 3. Segue o instalador e abre a StreamNexus.
 
-**No Mac:** segue os passos de [instalação no Mac](../README.pt.md#mac-apple-silicon-m1-ou-mais-recente) do README.
+**No Mac:** segue o [guia de instalação no Mac, com imagens](mac-install-pt.md).
 
 ## 2. Primeiro arranque
 

@@ -18,11 +18,13 @@ The installer is not code-signed yet, so Windows SmartScreen may show a warning:
 
 ### Mac (Apple Silicon: M1 or newer)
 
-1. Open the **[releases page](https://github.com/NightmareFTW/StreamNexus-releases/releases)** and pick the newest version that has `StreamNexus-<version>-arm64.dmg` under **Assets** (not every version has a Mac build). Download it.
-2. Open the `.dmg` and drag **StreamNexus** onto **Applications**.
-3. Open StreamNexus from Applications. The app is not signed by Apple, so the first time macOS blocks it: click **Done**, go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to the StreamNexus message, then confirm. You only do this once.
+The simplest way: open **Terminal**, paste this line and answer `y` to the two questions. The installer checks that the file is the original one and turns off no Mac protection.
 
-If macOS says the app "is damaged and can't be opened", open **Terminal**, run `xattr -cr /Applications/StreamNexus.app` and open it again. Intel Macs are not supported.
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/NightmareFTW/StreamNexus-releases/main/install-mac.sh)"
+```
+
+Prefer to do it by hand, or want to know why the Mac warns you? Follow the **[Mac installation guide, with pictures](docs/mac-install-en.md)**. Intel Macs are not supported.
 
 New to StreamNexus? Follow the **[installation and first steps guide (Portuguese)](docs/user-guide-pt.md)**. Much of the app works right away, with no accounts. The old family guide is [archived](docs/archive/family-guide-pt.md).
 
