@@ -24,7 +24,7 @@ A StreamNexus junta filmes, séries, TV, música e livros numa só app para Wind
 | **Início** | Calendário de estreias, sugestões e o widget de música |
 | **Filmes e Séries** | Catálogo completo, trailers e onde ver em Portugal |
 | **TV** | Canais em directo por país, com guia de programação em cerca de 70 países ("A dar agora", grelha e lembretes); nos canais da RTP, "Rever na RTP Play" |
-| **Música** | Pesquisa, álbuns, as tuas playlists e "Músicas de que gostas", com excertos de 30 segundos e faixas completas gratuitas quando existem |
+| **Música** | Pesquisa, álbuns, as tuas playlists e "Músicas de que gostas". Sem conta, só tocam as faixas gratuitas, quando existem; as outras precisam do Spotify Premium |
 | **Livros** | Descoberta de livros, a tua estante de leitura e livros gratuitos e legais (Internet Archive, Open Library, Project Gutenberg, Standard Ebooks, Wikisource, HathiTrust, LibriVox). O botão **Ler agora** abre o livro na app, com **ler em voz alta**. Em **Livros → Audiolivros**, audiolivros gratuitos da LibriVox, que retomam onde ficaste |
 | **Legendas** | Legendas em português de Portugal primeiro, sem conta. A app ouve o áudio e acerta sozinha as legendas desfasadas; se precisares, o painel tem **Ajustar a sincronização à mão** |
 | **Addons** | O **Torrentio** e o **PlavioHD** já vêm instalados: as ligações de vídeo aparecem na ficha de cada filme ou série. O PlavioHD dá ligações directas, sem conta; o Torrentio dá torrents, que tocam com o Real-Debrid ou no leitor P2P. Se não os quiseres, remove-os na página **Addons** |
@@ -40,7 +40,7 @@ Junta só o que te interessa, em **Definições**:
 - **Real-Debrid** (pago e pessoal): para ver filmes e séries a partir de torrents. Não partilhes a tua conta. Liga-a no cartão Real-Debrid do **Início**.
 - **Mais addons** (página **Addons**): cola o endereço `manifest.json` de um addon compatível com o Stremio. Nos addons com muitos catálogos (por exemplo, o TvVoo), **Todos os catálogos** põe-nos todos na mesma secção de uma vez. As ligações aparecem na ficha de cada título (nas séries, episódio a episódio). Se o Real-Debrid falhar, a app tenta sozinha um link directo de um addon. Em **Streams dos addons** podes tirar o visto **Real-Debrid** para ver torrents sem ele: nesse caso a app descarrega o vídeo de outras pessoas e partilha-o enquanto vês, e o teu endereço IP fica visível para elas.
 - **Catálogos de livros (OPDS)** (página **Addons**): liga o teu servidor de livros (Calibre-Web, Kavita, Komga…). Os livros dele aparecem nas fontes de cada livro.
-- **Spotify Premium:** para ouvires as músicas completas dentro da app e importares as tuas playlists. Liga a conta na aba **Música**.
+- **Spotify Premium:** para ouvires as músicas completas dentro da app, com as tuas playlists, artistas e álbuns. O Spotify limita o número de pessoas, por isso tens de pedir acesso primeiro: entra na tua conta StreamNexus, abre a aba **Música**, carrega em **Pedir acesso**, escreve o teu nome e o e-mail da conta Spotify e envia. Quando o administrador responder, carrega em **Ligar Spotify**.
 - **OpenSubtitles:** a conta só dá acesso a mais algumas legendas.
 - **SubDL** e **LegendasDivx.pt:** mais legendas em português. O SubDL pede uma chave gratuita (subdl.com); o LegendasDivx pede o token do teu perfil de membro. Cola-os em **Definições → Integrações**.
 - **Trakt:** o que vês fica também no histórico do Trakt, e o que já tinhas no Trakt (vistos, a meio e watchlist) aparece na app. Em **Definições → Ligações**, carrega em **Ligar a conta Trakt**, escreve no site do Trakt o código que aparece e aceita. Cada perfil liga a sua conta.
@@ -58,5 +58,6 @@ A app procura versões novas quando arranca. Em **Definições → Actualizaçõ
 - **Um serviço de streaming fica no ecrã de carregamento ou abre na página do serviço:** ao fim de alguns segundos a página aparece para continuares lá (por exemplo, para iniciar sessão ou escolher o episódio). Com uma ligação à internet lenta, o vídeo pode demorar a arrancar.
 - **O leitor da Audible diz "O leitor não tem sessão na conta Audible onde compraste este livro":** estava a tocar só a amostra. Carrega em **Iniciar sessão na Audible**, entra com a conta onde compraste o livro, fecha a janela e carrega em **Tentar de novo**.
 - **"A tua conta Audible está a tocar noutro dispositivo":** a Audible só deixa ouvir num sítio de cada vez. Carrega em **Ouvir aqui**.
+- **"A tua conta Spotify ainda não tem acesso":** carrega em **Pedir acesso** na aba **Música**. Depois de o administrador responder, carrega em **Verificar outra vez**.
 - **Um canal de TV não abre:** as emissões públicas às vezes param. A app esconde sozinha os canais que estão em baixo; experimenta outro canal.
 - **"Rever na RTP Play" mostra um aviso de cookies:** aceita uma vez e a escolha fica guardada.
