@@ -54,7 +54,7 @@ Live channels by country, with a programme guide for about 70 countries: what is
 
 ### Music
 ![Music](screenshots/05-music.png)
-A Spotify-style music tab with search, albums, your playlists and liked songs, Spotify playlist import, previews, and full playback with Spotify Premium.
+A Spotify-style music tab with search, albums, your playlists and liked songs, Spotify playlist import, and full playback inside the app with Spotify Premium.
 
 ### Books
 ![Books](screenshots/06-books.png)
@@ -110,7 +110,7 @@ Updates, title language, invites, streaming services, connections, account and c
 - **Less dependent on Real-Debrid**: if Real-Debrid fails, the player tries a direct addon link. You can also untick **Real-Debrid** in "Addon streams" to play torrents with the built-in P2P player (your IP is then visible to other peers).
 - **Prowlarr + Real-Debrid**: search your indexers (results by seeders, with an indexer filter) and play files that are ready in your Real-Debrid account.
 - **Live TV** by country, with a **TV guide** for about 70 countries (on now, grid, reminders) and RTP Play catch-up for RTP channels.
-- **Music** like Spotify: search, albums, your own playlists and liked songs, Spotify playlist import, previews and full playback with Premium.
+- **Music** like Spotify: search, albums, your own playlists and liked songs, your Spotify library, and full playback with Premium.
 - **Books and audiobooks**: free legal sources, your own OPDS catalogs (Calibre-Web, Kavita, Komga…), an **in-app EPUB/PDF reader** with read aloud, and free LibriVox audiobooks.
 - **Optional account** to keep your household's profiles on any PC, and an **invite code** to share your setup (encrypted, with a PIN sent separately).
 - **Contact the administrator**: with a StreamNexus account, send a message from Settings → Contact and read the replies there. Only you and the administrator can see them.
@@ -120,7 +120,7 @@ Updates, title language, invites, streaming services, connections, account and c
 
 ## What you need
 
-Nothing to start: TV, music previews, free books, subtitles and the pre-installed addons work without accounts. Add only the services you plan to use, in **Settings**:
+Nothing to start: TV, free books, subtitles and the pre-installed addons work without accounts. Add only the services you plan to use, in **Settings**:
 
 | Service | What it is for |
 |---|---|
@@ -130,7 +130,7 @@ Nothing to start: TV, music previews, free books, subtitles and the pre-installe
 | **OpenSubtitles** (optional) | More subtitle results |
 | **SubDL**, **LegendasDivx.pt** (optional) | More Portuguese subtitles |
 | **Gemini** (optional, free key) | Translate subtitles to Portugal Portuguese |
-| **Spotify Premium** (optional) | Full music playback inside the app |
+| **Spotify Premium** (optional) | Full music playback inside the app. Places are limited by Spotify: ask for access in the Music tab |
 | **Netflix, HBO Max, Disney+…** (optional) | Watch what you already pay for inside the app |
 | **Audible** (optional) | Listen to the audiobooks you bought inside the app |
 
