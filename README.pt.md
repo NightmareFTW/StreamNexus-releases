@@ -54,7 +54,7 @@ Canais em directo por país, com guia de programação para cerca de 70 países:
 
 ### Música
 ![Música](screenshots/05-music.png)
-Uma aba de música ao estilo do Spotify, com pesquisa, álbuns, as tuas playlists e músicas de que gostas, importação de playlists do Spotify, excertos e reprodução completa com o Spotify Premium.
+Uma aba de música ao estilo do Spotify, com pesquisa, álbuns, as tuas playlists e músicas de que gostas, importação de playlists do Spotify e reprodução completa dentro da app com o Spotify Premium.
 
 ### Livros
 ![Livros](screenshots/06-books.png)
@@ -110,7 +110,7 @@ Actualizações, língua dos títulos, convites, serviços de streaming, ligaç�
 - **Menos dependente do Real-Debrid**: se o Real-Debrid falhar, o leitor tenta uma ligação directa de um addon. Também podes tirar o visto **Real-Debrid** em "Streams dos addons" para ver torrents com o leitor P2P integrado (o teu endereço IP fica então visível para as outras pessoas).
 - **Prowlarr + Real-Debrid**: pesquisa nos teus indexadores (resultados por seeders, com filtro por indexador) e toca ficheiros que já estão prontos na tua conta do Real-Debrid.
 - **TV em directo** por país, com **guia de TV** para cerca de 70 países (a dar agora, grelha, lembretes) e RTP Play para rever os canais da RTP.
-- **Música** como no Spotify: pesquisa, álbuns, as tuas playlists e músicas de que gostas, importação de playlists do Spotify, excertos e reprodução completa com Premium.
+- **Música** como no Spotify: pesquisa, álbuns, as tuas playlists e músicas de que gostas, a tua biblioteca do Spotify e reprodução completa com Premium.
 - **Livros e audiolivros**: fontes gratuitas e legais, os teus catálogos OPDS (Calibre-Web, Kavita, Komga…), um **leitor de EPUB/PDF** dentro da app com leitura em voz alta e audiolivros gratuitos da LibriVox.
 - **Conta opcional** para teres os perfis da casa em qualquer computador, e um **código de convite** para partilhar a tua configuração (cifrado, com um PIN enviado à parte).
 - **Falar com o administrador**: com uma conta StreamNexus, envia uma mensagem em Definições → Contacto e vê lá as respostas. Só tu e o administrador as vêem.
@@ -120,7 +120,7 @@ Actualizações, língua dos títulos, convites, serviços de streaming, ligaç�
 
 ## O que precisas
 
-Nada para começar: a TV, os excertos de música, os livros gratuitos, as legendas e os addons já instalados funcionam sem contas. Junta só os serviços que pensas usar, em **Definições**:
+Nada para começar: a TV, os livros gratuitos, as legendas e os addons já instalados funcionam sem contas. Junta só os serviços que pensas usar, em **Definições**:
 
 | Serviço | Para que serve |
 |---|---|
@@ -130,7 +130,7 @@ Nada para começar: a TV, os excertos de música, os livros gratuitos, as legend
 | **OpenSubtitles** (opcional) | Mais resultados de legendas |
 | **SubDL**, **LegendasDivx.pt** (opcional) | Mais legendas em português |
 | **Gemini** (opcional, chave gratuita) | Traduzir legendas para português de Portugal |
-| **Spotify Premium** (opcional) | Música completa dentro da app |
+| **Spotify Premium** (opcional) | Música completa dentro da app. Os lugares são limitados pelo Spotify: pede acesso na aba Música |
 | **Netflix, HBO Max, Disney+…** (opcional) | Ver dentro da app o que já pagas |
 | **Audible** (opcional) | Ouvir na app os audiolivros que compraste |
 
