@@ -112,7 +112,7 @@ Updates, title language, invites, streaming services, connections, account and c
 - **Live TV** by country, with a **TV guide** for about 70 countries (on now, grid, reminders) and RTP Play catch-up for RTP channels.
 - **Music** like Spotify: search, albums, your own playlists and liked songs, your Spotify library, and full playback with Premium.
 - **Books and audiobooks**: free legal sources, your own OPDS catalogs (Calibre-Web, Kavita, Komga…), an **in-app EPUB/PDF reader** with read aloud, and free LibriVox audiobooks.
-- **Optional account** to keep your household's profiles on any PC, and an **invite code** to share your setup (encrypted, with a PIN sent separately).
+- **Optional account** to keep your household's profiles on any PC, together with your connected services (Real-Debrid, keys, add-ons…) encrypted with your password, plus an optional saver for streaming sign-ins, and an **invite code** to share your setup (encrypted, with a PIN sent separately).
 - **Contact the administrator**: with a StreamNexus account, send a message from Settings → Contact and read the replies there. Only you and the administrator can see them.
 - **In-app updates**, verified with SHA-256.
 - **Festive seasons** (Christmas, New Year, Carnival, Easter, Portuguese summer festivals, Halloween…): a touch on the logo, an animation at the top of the window and decorations on the "Welcome", invite and "Who's watching?" screens, like Christmas lights. Turn it off in Settings → General.

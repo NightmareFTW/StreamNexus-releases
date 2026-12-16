@@ -112,7 +112,7 @@ Actualizações, língua dos títulos, convites, serviços de streaming, ligaç�
 - **TV em directo** por país, com **guia de TV** para cerca de 70 países (a dar agora, grelha, lembretes) e RTP Play para rever os canais da RTP.
 - **Música** como no Spotify: pesquisa, álbuns, as tuas playlists e músicas de que gostas, a tua biblioteca do Spotify e reprodução completa com Premium.
 - **Livros e audiolivros**: fontes gratuitas e legais, os teus catálogos OPDS (Calibre-Web, Kavita, Komga…), um **leitor de EPUB/PDF** dentro da app com leitura em voz alta e audiolivros gratuitos da LibriVox.
-- **Conta opcional** para teres os perfis da casa em qualquer computador, e um **código de convite** para partilhar a tua configuração (cifrado, com um PIN enviado à parte).
+- **Conta opcional** para teres os perfis da casa em qualquer computador, junto com os serviços ligados (Real-Debrid, chaves, addons…) cifrados com a tua palavra-passe e, se quiseres, os inícios de sessão dos serviços de streaming, e um **código de convite** para partilhar a tua configuração (cifrado, com um PIN enviado à parte).
 - **Falar com o administrador**: com uma conta StreamNexus, envia uma mensagem em Definições → Contacto e vê lá as respostas. Só tu e o administrador as vêem.
 - **Actualizações dentro da app**, confirmadas com SHA-256.
 - **Épocas festivas** (Natal, Passagem de Ano, Carnaval, Páscoa, Santos Populares, Halloween…): enfeite no logótipo, animação no topo da janela e decoração nos ecrãs "Bem-vindo", do convite e "Quem está a ver?", como as luzes de Natal. Desliga-se em Definições → Geral.
